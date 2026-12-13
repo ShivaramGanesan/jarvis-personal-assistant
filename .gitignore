@@ -1,0 +1,30 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+keys
+.env
+.env.*
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Models
+models/
+
+# Screenshots
+screenshots/
+
+# Temporary test files
+gemini_test.py
+live_test.py
+mic_test.py
+speaker_test.py
+test_*.py
+
+# Backups
+voice_assistant_backup*.py
